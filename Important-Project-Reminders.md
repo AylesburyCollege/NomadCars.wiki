@@ -1,0 +1,1 @@
+The password for each fictitious customer in this project is 'Bucks2019'
